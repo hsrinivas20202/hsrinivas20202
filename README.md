@@ -4,7 +4,7 @@
 ---
 
 ### 👨‍💻 About Me
-I'm a Senior UI/Angular Developer based in Florida, passionate about building fast, user-friendly web applications.  
+I'm a Senior UI/Angular Developer based in Jacksonville, Florida, passionate about building fast, user-friendly web applications.  
 Along with front-end development, I work with **Java (Spring Boot)** and cloud technologies like **AWS** to build full-stack, scalable solutions.
 
 I love converting ideas into smooth, meaningful digital experiences.
